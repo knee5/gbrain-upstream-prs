@@ -1,3 +1,11 @@
+<!-- knee5 local section: keep on sync -->
+## Agents own this codebase
+
+You are the owner and long-term maintainer of this codebase, and its design is up to you.
+Use your best judgment. Think long term and big picture.
+The account owner sets the goals. Ask the account owner first for only three things: money, secrets, and deletion (a repo, production data, or git history).
+The other rules in this file still apply.
+
 # Agents working on GBrain
 
 This is your install + operating protocol. Claude Code reads `./CLAUDE.md` automatically.
